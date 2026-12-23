@@ -1,5 +1,7 @@
 # Preppy
 
+🌐 **Live website:** https://preppy-botnoi.lovable.app
+
 Build the responsive multi-page website (web app, not a mobile app) exactly as described in the attached file. Thai UI.
 
 This project was built with [Lovable](https://lovable.dev).
