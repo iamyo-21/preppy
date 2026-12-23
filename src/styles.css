@@ -189,20 +189,20 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .compact-section { padding: 40px 0; }
 
 /* ---------- header ---------- */
-.site-header { position: sticky; top: 0; z-index: 40; background: oklch(0.997 0.004 91.4 / 0.88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--p-line); }
+.site-header { position: sticky; isolation: isolate; top: 0; z-index: 40; background: oklch(0.997 0.004 91.4 / 0.88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--p-line); }
 .header-inner { display: flex; align-items: center; gap: 24px; height: 68px; }
 .brand-wordmark { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 6px; }
 .brand-spark { color: var(--p-orange); font-size: 20px; }
 .brand-period, .footer-brand span { color: var(--p-orange); }
 .main-nav { display: flex; gap: 4px; margin-left: auto; }
-.nav-link { padding: 8px 14px; border-radius: 999px; font-size: 15px; color: var(--p-soft); transition: background .2s, color .2s; }
+.nav-link { white-space: nowrap; padding: 8px 14px; border-radius: 999px; font-size: 15px; color: var(--p-soft); transition: background .2s, color .2s; }
 .nav-link:hover { background: var(--p-card); color: var(--p-ink); }
 .nav-link.is-active { background: var(--p-card); color: var(--p-brown); font-weight: 600; }
 .header-cta { background: var(--p-ink); color: var(--p-white); padding: 9px 18px; border-radius: 999px; font-size: 15px; font-weight: 500; white-space: nowrap; }
 .header-cta:hover { background: var(--p-deep); }
 .menu-toggle { display: none; margin-left: auto; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--p-line); background: var(--p-white); flex-direction: column; justify-content: center; align-items: center; gap: 5px; }
 .menu-toggle span { display: block; width: 18px; height: 2px; background: var(--p-ink); border-radius: 2px; }
-@media (max-width: 960px) {
+@media (max-width: 1120px) {
   .menu-toggle { display: inline-flex; }
   .header-cta { display: none; }
   .main-nav { display: none; position: absolute; top: 68px; left: 0; right: 0; flex-direction: column; background: var(--p-cream); border-bottom: 1px solid var(--p-line); padding: 12px 20px 20px; }
