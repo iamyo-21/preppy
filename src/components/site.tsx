@@ -63,7 +63,7 @@ export function ChatHint({ keyword, compact = false, id }: { keyword: string; co
 }
 
 export function PageIntro({ eyebrow, title, description }: { eyebrow: string; title: string; description: string }) {
-  return <header className="page-intro"><span className="eyebrow"><span className="eyebrow-dot" />{eyebrow}</span><h1>{title.split("\n").map((line, index) => <span key={line}>{index > 0 && <br />}{line}</span>)}</h1><p>{description}</p></header>;
+  return <header className="page-intro"><span className="eyebrow"><span className="eyebrow-dot" />{eyebrow}</span><h1>{title.split(/\\n|\n/).map((line, index) => <span key={line}>{index > 0 && <br />}{line}</span>)}</h1><p>{description}</p></header>;
 }
 
 export function SectionHeading({ eyebrow, title, description, align = "center" }: { eyebrow: string; title: string; description: string; align?: "center" | "left" }) {
